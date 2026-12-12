@@ -1,0 +1,8 @@
+{
+  "scope": "把零基字节偏移转换为从 1 开始的行号和字节列，接受文件尾。",
+  "domain": "枚举双行文本的所有偏移、负数和越界偏移。",
+  "mutant": [
+    "    if off < 0 || off > s.len { return 0, 0; } var line = 1; var col = 1;",
+    "    if off < 0 || off >= s.len { return 0, 0; } var line = 1; var col = 1;"
+  ]
+}
